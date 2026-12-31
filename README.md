@@ -19,6 +19,16 @@ Free, 100% browser-side bilingual (**English LTR & Arabic RTL**) financial, HR, 
 - 🔍 [ZATCA Phase 1 & 2 QR Code TLV Base64 Decoder & Validator](https://khalij-tools.pages.dev/zatca-qr-decoder.html)
 - 📄 [Bilingual Arabic-English Salary Certificate & NOC PDF Generator](https://khalij-tools.pages.dev/salary-certificate.html)
 
+## Offline Excel & Word Toolkit (2026 Edition)
+
+Need editable offline spreadsheets and bilingual Word templates for HR & small businesses across the 6 GCC countries?
+
+- **[GCC HR & Small Business Bilingual Toolkit (2026 Edition) — $9 on Gumroad](https://zhanghl.gumroad.com/l/gcc-hr-toolkit-2026)**
+  - 6-Country GCC Gratuity & Final Settlement Excel Calculator + 25-Staff HR Liability Tracker (243 live formulas across 3 workbooks)
+  - Saudi GOSI 2026 Payroll Calculator & Auto-Linked Bilingual A4 Payslip (SAR 45,000 cap, 10.75% / 9.75% / 2% rates)
+  - Saudi 15% VAT & UAE 5% VAT Bilingual Excel Invoice Templates
+  - 3 Editable EN/AR Word Letters: Salary Certificate, Travel/Visa NOC & Final Settlement Clearance Form (100% macro-free)
+
 ## Privacy & Architecture
 
 - Pure static HTML5, CSS (logical RTL/LTR), and vanilla ES6 JavaScript — zero server-side tracking or data upload.
